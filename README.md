@@ -318,3 +318,4 @@ For questions or support, please refer to the technical report or demo video.
 **Built with:** Python, Gradio, pandas, matplotlib, seaborn
 **Design Pattern:** Strategy Pattern for visualizations
 **Highlight:** LLM-powered natural language analytics with secure sandbox execution
+# CS5130Final_project
